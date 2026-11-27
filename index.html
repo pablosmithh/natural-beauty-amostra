@@ -348,7 +348,8 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-.01em
   .mapa{min-height:340px}
 }
 @media (max-width:520px){
-  .topo .marca span{display:none}
+  .topo .marca{gap:8px}
+  .topo .marca span{font-size:16px;letter-spacing:.04em} /* v9: o nome da marca fica visível no celular (pedido do senhor, 27/11) */
   .rodape-in{grid-template-columns:1fr}
   .fontes a{flex-wrap:wrap}
   .fontes span{text-align:left;order:3;width:100%}
@@ -359,6 +360,10 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-.01em
   .hero-acoes{flex-direction:column;width:100%}
   .lingua{min-width:48px;padding:0 10px}
   .topo .botao{padding:0 13px}
+  .topo{gap:6px}
+  .topo .marca{gap:6px}
+  .topo .marca img{width:30px;height:30px}
+  .topo .marca span{font-size:14px;letter-spacing:.02em}
 }
 /* movimento reduzido: tudo parado e legível */
 @media (prefers-reduced-motion:reduce){
