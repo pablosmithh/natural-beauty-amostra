@@ -391,7 +391,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-.01em
     <a href="#duvidas" data-en="FAQ">Dúvidas</a>
   </nav>
   <div class="topo-acoes">
-    <button class="lingua" id="lingua" type="button" aria-label="Switch to English" lang="en">EN</button>
+    <!-- v11: só português, sem botão de idioma (pedido do senhor, 27/11) -->
     <a class="botao botao-rosa" href="https://www.fresha.com/a/natural-b-eauty-spa-lisboa-lisboa-rua-gomes-freire-rx4ysbbi/booking?entryPoint=venue_see_all_services" target="_blank" rel="noopener" data-en="Book">Marcar</a>
   </div>
 </header>
@@ -5434,7 +5434,7 @@ document.documentElement.classList.add("js");
   const arias = [...document.querySelectorAll("[data-en-aria]")]; arias.forEach((el) => { el._pt = el.getAttribute("aria-label"); });
   const bt = document.getElementById("lingua"); let en = false;
   window.NB_lingua = () => en;
-  bt.addEventListener("click", () => {
+  if (bt) bt.addEventListener("click", () => {
     en = !en; document.documentElement.lang = en ? "en" : "pt-PT";
     els.forEach((el) => { el.innerHTML = en ? el.dataset.en : el._pt; if (el.hasAttribute("data-texto")) el.removeAttribute("aria-label"); });
     alts.forEach((el) => { el.alt = en ? el.dataset.enAlt : el._pt; });
